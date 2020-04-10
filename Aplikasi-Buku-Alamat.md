@@ -28,5 +28,5 @@ tunggu selesai dan ng serve memanggil localhost:4200
 ![11](https://user-images.githubusercontent.com/62318068/78963152-c7d4bf80-7b20-11ea-8801-5f5d390d3aac.PNG)
 14 Delete Alamat
 ![delete](https://user-images.githubusercontent.com/62318068/78963160-d28f5480-7b20-11ea-8fa6-25286c62b79a.PNG)
-15 Aplikasi Buku Alamat
-![10](https://user-images.githubusercontent.com/62318068/78963136-b8557680-7b20-11ea-88fc-0ac3b5ad8747.PNG)
+15 Aplikasi Buku Alamat Setelah Di Delete
+![terbaru](https://user-images.githubusercontent.com/62318068/78963763-aa085a00-7b22-11ea-90fd-f16b9ee48d59.PNG)
