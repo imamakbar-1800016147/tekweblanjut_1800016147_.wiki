@@ -30,5 +30,5 @@ tunggu selesai dan ng serve memanggil localhost:4200
 ![delete](https://user-images.githubusercontent.com/62318068/78963160-d28f5480-7b20-11ea-8fa6-25286c62b79a.PNG)
 15 Aplikasi Buku Alamat Setelah Di Delete
 ![terbaru](https://user-images.githubusercontent.com/62318068/78963763-aa085a00-7b22-11ea-90fd-f16b9ee48d59.PNG)
-16 Tampilan Pada Localhost/buku-alamat
+16 Tampilan Pada localhost/buku-alamat
 ![aaaaa](https://user-images.githubusercontent.com/62318068/79147331-fdfa9380-7ded-11ea-80b1-590117136d26.PNG)
